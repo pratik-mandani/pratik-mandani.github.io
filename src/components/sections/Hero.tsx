@@ -12,9 +12,9 @@ export function Hero() {
             {/* System Status / Coordinate Badge */}
             <div className="inline-flex flex-wrap items-center gap-2 sm:gap-2.5 px-3 py-1 rounded-full text-[11px] sm:text-xs font-mono font-medium text-slate-600 bg-slate-100 border border-slate-200 max-w-full">
               <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse shrink-0"></span>
-              <span>SYS // PRODUCT DEV &amp; FULL-STACK</span>
+              <span>SYS // EV QC, PRODUCT DEV &amp; FULL-STACK</span>
               <span className="text-slate-300 hidden sm:inline">•</span>
-              <span className="text-slate-500">7 YEARS EXP</span>
+              <span className="text-slate-500">8 YEARS EXP</span>
             </div>
 
             {/* Name */}

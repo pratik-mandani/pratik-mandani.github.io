@@ -72,7 +72,7 @@ export function Resume() {
             </div>
 
             <div className="pt-4 text-xs font-mono text-slate-400">
-              PRATIK_MANDANI_RESUME.PDF • 7 YEARS TRACK RECORD
+              PRATIK_MANDANI_RESUME.PDF • 8 YEARS TRACK RECORD
             </div>
 
           </div>

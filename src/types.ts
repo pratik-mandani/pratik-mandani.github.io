@@ -4,6 +4,8 @@ export interface JourneyStage {
   stageNumber: number;
   period: string;
   title: string;
+  company?: string;
+  durationLabel?: string;
   items: string[];
 }
 

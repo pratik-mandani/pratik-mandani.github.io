@@ -14,7 +14,7 @@ export function Experience() {
             Professional Experience
           </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            Detailed operational tenure across full-stack software development at Altius Infoway and hardware manufacturing R&amp;D at Symbian Vending Solutions.
+            Detailed operational tenure across EV DC Fast Charger QC &amp; assembly at Griden Power, full-stack software development at Altius Infoway, and hardware manufacturing R&amp;D at Symbian Vending Solutions.
           </p>
         </div>
 

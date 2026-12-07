@@ -10,20 +10,21 @@ import {
 
 export const personalInfo = {
   name: 'Pratik Mandani',
-  mainTitle: 'Product Development & Full-Stack Engineer',
-  subtitle: 'Electronics • Embedded Systems • Firmware • Industrial Automation • Web Development',
-  totalExperience: '7 Years of Experience',
+  mainTitle: 'Quality Control & Assembly Engineer (EV DC Fast Chargers)',
+  subtitle: 'EV DC Fast Chargers • Quality Control & Assembly • Electronics R&D • Embedded CAN/ESP32 • Full-Stack Web',
+  totalExperience: '8 Years of Experience',
   companySummary: [
-    { company: 'Symbian Vending Solutions', period: 'Nov 2018 – Mar 2022', duration: '3 years' },
-    { company: 'Altius Infoway', period: 'May 2022 – Present', duration: '4 years' },
+    { company: 'Griden Power', period: 'Nov 2026 – Present', duration: 'Current' },
+    { company: 'Altius Infoway', period: 'May 2022 – Nov 2026', duration: '4.5 years' },
+    { company: 'Symbian Vending Solutions', period: 'Nov 2018 – Mar 2022', duration: '3.5 years' },
   ],
   heroIntro:
-    'Engineer with 7 years of hands-on experience across vending-machine product development, electronics, hardware integration, machine testing, R&D and web application development. Currently working with PHP/Laravel and building embedded firmware projects with ESP32 and C/C++.',
+    'Hybrid Electronics & Communication Engineer with 8 years of hands-on experience spanning 40kW–240kW CCS2 EV DC Fast Charger Quality Control at Griden Power, electromechanical product R&D at Symbian Vending Solutions, and PHP/Laravel full-stack development at Altius Infoway, alongside active ESP32 & CAN Bus firmware projects.',
   stats: [
-    { value: '7 Years', label: 'Experience' },
+    { value: '8 Years', label: 'Experience' },
+    { value: '40–240kW', label: 'EV DC Chargers' },
     { value: '100+', label: 'Websites' },
-    { value: '3 Years', label: 'Product / Vending' },
-    { value: '4 Years', label: 'Web Development' },
+    { value: '3.5 Yrs', label: 'Product / R&D' },
   ],
   contact: {
     email: 'pratikmandani61508@gmail.com',
@@ -38,16 +39,16 @@ export const personalInfo = {
 export const aboutContent = {
   heading: 'About Me',
   paragraphs: [
-    'I am a Product Development & Full-Stack Engineer with 7 years of hands-on experience across vending-machine manufacturing, electronics, PCB prototyping, machine integration, R&D and web application development.',
-    'My journey started with hands-on production and electronics work, progressed into product and vending-machine R&D, and later expanded into PHP/Laravel full-stack development.',
-    'I currently continue developing my embedded firmware skills through personal projects such as KOTL.',
+    'I am a Hybrid Electronics & Communication Engineer with 8 years of hands-on experience spanning EV DC Fast Charger Quality Control, electromechanical product R&D/production, and PHP/Laravel full-stack development.',
+    'Currently working as a Quality Control & Assembly Engineer at Griden Power, I handle 40kW–240kW CCS2 DC fast charger assembly, power module configuration (CDM), EV simulator validation, CAN Bus diagnostics, and high-voltage safety testing (IMD/SPD/Contactors).',
+    'Previously, I led production and hardware R&D (15-member team) for 3+ years at Symbian Vending Solutions and delivered 100+ corporate, e-commerce, and ERP web applications over 4+ years at Altius Infoway, alongside active ESP32 embedded projects such as KOTL and an EVSE CAN-OCPP Gateway.',
   ],
   disciplineFlow: [
     'Electronics',
-    'Product Development',
-    'R&D',
+    'Product R&D',
     'Full-Stack',
-    'Embedded',
+    'EV QC & Testing',
+    'Embedded CAN',
   ],
 };
 
@@ -56,6 +57,8 @@ export const journeyStages: JourneyStage[] = [
     stageNumber: 1,
     period: '2018',
     title: 'Electronics & Production',
+    company: 'Symbian Vending Solutions',
+    durationLabel: '1 YR',
     items: [
       'Machine assembly',
       'Wiring',
@@ -68,6 +71,8 @@ export const journeyStages: JourneyStage[] = [
     stageNumber: 2,
     period: '2019 – 2022',
     title: 'Product Development & R&D',
+    company: 'Symbian Vending Solutions',
+    durationLabel: '3 YRS',
     items: [
       'Vending machines',
       'PCB prototyping',
@@ -80,8 +85,10 @@ export const journeyStages: JourneyStage[] = [
   },
   {
     stageNumber: 3,
-    period: '2022 – Present',
+    period: 'May 2022 – Nov 2026',
     title: 'Web & Full-Stack Development',
+    company: 'Altius Infoway',
+    durationLabel: '4.5 YRS',
     items: [
       'Frontend development',
       'PHP',
@@ -93,6 +100,20 @@ export const journeyStages: JourneyStage[] = [
       'ERP / business applications',
       'Deployment',
       'Client communication',
+    ],
+  },
+  {
+    stageNumber: 4,
+    period: 'Nov 2026 – Present',
+    title: 'EV DC Fast Charger QC & CAN',
+    company: 'Griden Power',
+    durationLabel: 'CURRENT',
+    items: [
+      '40kW–240kW CCS2 assembly',
+      'End-of-line QC testing',
+      'CDM module addressing',
+      'EV simulator & CAN diagnostics',
+      'IMD, SPD & contactor checks',
     ],
   },
 ];
@@ -449,9 +470,35 @@ export const webProjects = moreWebProjects;
 
 export const experienceData: ExperienceItem[] = [
   {
+    company: 'Griden Power',
+    period: 'Nov 2026 – Present',
+    duration: 'Current',
+    designation: 'Quality Control & Assembly Engineer (EV DC Fast Chargers)',
+    careerProgression: [
+      'EV Charger Assembly & Wiring',
+      'End-of-Line QC Testing',
+      'CCS2 / CDM & CAN Diagnostics',
+    ],
+    contextNote: 'Assembly, wiring verification, and end-of-line Quality Control (QC) testing of 40kW to 240kW CCS2 DC Fast EV Charging Stations.',
+    responsibilities: [
+      '40kW–240kW CCS2 DC Fast Charger assembly',
+      'Wiring verification & harness routing',
+      'End-of-line Quality Control (QC) testing',
+      'CCS2 controller configuration (CDM)',
+      'Power module addressing (30kW / 40kW modules)',
+      'Station capacity upgrades (60kW to 80kW)',
+      'Functional validation via EV simulators',
+      'CAN Bus diagnostics & fault isolation',
+      'Insulation monitoring (IMD) verification',
+      'Surge protection device (SPD) checks',
+      'AC/DC contactor troubleshooting',
+      'High-voltage safety & power-stage checks',
+    ],
+  },
+  {
     company: 'Altius Infoway',
-    period: 'May 2022 – Present',
-    duration: '4 years',
+    period: 'May 2022 – Nov 2026',
+    duration: '4.5 years',
     designation: 'Laravel Full-Stack Developer',
     careerProgression: [
       'Frontend Intern',
@@ -482,7 +529,8 @@ export const experienceData: ExperienceItem[] = [
   {
     company: 'Symbian Vending Solutions',
     period: 'Nov 2018 – Mar 2022',
-    duration: '3 years',
+    duration: '3.5 years',
+    designation: 'R&D & Production Team Leader',
     teamSize: 'Approx team: 15 members',
     careerProgression: [
       'Assembly Worker',
@@ -512,38 +560,40 @@ export const experienceData: ExperienceItem[] = [
 
 export const skillsCategories: SkillCategoryGroup[] = [
   {
-    category: 'PRODUCT & ELECTRONICS',
+    category: 'EV QC, PRODUCT & ELECTRONICS',
     skills: [
-      'Electronics Troubleshooting',
-      'PCB Prototyping',
-      'PCB Design',
+      'Quality Control (QC)',
+      'EV DC Fast Chargers (40kW–240kW)',
+      'CCS2 Protocol',
+      'CDM Power Module Addressing',
+      'EV Simulator Validation',
+      'CAN Bus Diagnostics',
+      'IMD / SPD Safety Testing',
+      'AC/DC Contactors',
+      'Assembly & Production',
+      'PCB Prototyping & Design',
       'PCB Repair & Troubleshooting',
       'Component-Level Troubleshooting',
-      'Hardware Testing',
-      'Machine Assembly',
-      'Wiring',
-      'Product Development',
-      'Machine Integration',
-      'Industrial Automation',
-      'Vending Systems',
       'SMD Soldering',
       'Through-Hole Soldering',
     ],
   },
   {
-    category: 'EMBEDDED & FIRMWARE',
+    category: 'EMBEDDED, CAN & FIRMWARE',
     skills: [
       'C',
       'C++',
       'ESP32',
       'Arduino',
+      'SN65HVD230 CAN Transceiver',
+      'SavvyCAN / DBC Decoding',
+      'OCPP 1.6J',
       'GPIO',
       'ADC',
       'I2C',
       'SPI',
       'UART',
       'I2S',
-      'Sensors',
       'Firmware Development',
     ],
   },

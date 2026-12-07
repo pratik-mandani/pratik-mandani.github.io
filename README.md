@@ -5,15 +5,15 @@
 
 > **Live Portfolio URL**: [https://pratik-mandani.github.io/](https://pratik-mandani.github.io/)
 
-Personal engineering portfolio of **Pratik Mandani**, showcasing 7+ years of hands-on industrial product testing, QA/QC workflows, PCB prototyping, and embedded firmware engineering, combined with 4+ years of full-stack web software development (PHP, Laravel, MySQL, REST APIs).
+Personal engineering portfolio of **Pratik Mandani**, showcasing 8 years of hands-on experience across EV DC Fast Charger Quality Control (Griden Power), electromechanical product R&D & PCB prototyping (Symbian Vending Solutions), embedded firmware engineering (ESP32 & CAN Bus), and 4.5 years of full-stack web software development (Altius Infoway).
 
 ---
 
 ## ⚡ Core Technical Positioning
 
-- **Product Development & Hardware**: Electro-mechanical assembly, production line planning, stage-gate QA/QC checklists, digital multimeter & oscilloscope testing, precision hand soldering, and SMD component rework.
-- **Embedded & Firmware Engineering**: ESP32, Arduino IDE, low-level C/C++ state machines, sensor arrays, I2C, SPI, UART, I2S digital audio DACs, and PLC/Raspberry Pi integration.
-- **Full-Stack Web Engineering**: 4+ continuous years at Altius Infoway delivering 100+ production platforms, custom ERP/CRM administrative software, MySQL database optimization, and pixel-perfect Figma-to-HTML implementations.
+- **EV Charging QC & Hardware R&D**: 40kW–240kW CCS2 DC Fast Charger assembly & end-of-line QC testing, CDM power module addressing, EV simulator & CAN Bus diagnostics, IMD/SPD/contactor validation, PCB prototyping, and precision SMD/through-hole soldering.
+- **Embedded & Firmware Engineering**: ESP32, Arduino IDE, low-level C/C++ state machines, CAN Bus (SN65HVD230, SavvyCAN DBC decoding, OCPP 1.6J), sensor arrays, I2C, SPI, UART, and I2S digital audio DACs.
+- **Full-Stack Web Engineering**: 4.5 years at Altius Infoway delivering 100+ production platforms, custom ERP/CRM administrative software, MySQL database optimization, and pixel-perfect Figma-to-HTML implementations.
 
 ---
 

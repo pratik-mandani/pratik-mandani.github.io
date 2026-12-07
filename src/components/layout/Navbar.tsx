@@ -24,7 +24,7 @@ export function Navbar() {
           <span className="w-2.5 h-2.5 rounded-full bg-blue-600"></span>
           <span className="font-bold text-base tracking-tight">Pratik Mandani</span>
           <span className="hidden sm:inline-block text-xs text-slate-400 font-normal pl-1 border-l border-slate-200">
-            Product Development &amp; Full-Stack
+            EV QC, Product Dev &amp; Full-Stack
           </span>
         </a>
 

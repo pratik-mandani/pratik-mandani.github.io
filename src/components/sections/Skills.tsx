@@ -4,14 +4,14 @@ export function Skills() {
   const groupMeta = [
     {
       symbol: '⚡',
-      badge: 'HARDWARE & R&D',
-      scope: 'PCB prototyping, schematic design in Proteus 8, 24V-12V power conversion, signal isolation, QA/QC machine testing, and assembly harness wiring.',
+      badge: 'EV QC, HARDWARE & R&D',
+      scope: '40kW–240kW CCS2 EV fast charger QC, CDM power module addressing, EV simulator & CAN Bus diagnostics, IMD/SPD safety testing, PCB design & SMD soldering.',
       accent: 'text-amber-600 bg-amber-50 border-amber-200',
     },
     {
       symbol: '⎔',
-      badge: 'MCU & EMBEDDED BUS',
-      scope: 'ESP32 & Arduino C/C++ firmware, SSD1306 OLED RoboEyes, MAX98357A I2S DAC audio, MAX9814 microphone ADC, and non-blocking state loops.',
+      badge: 'MCU, CAN & EMBEDDED',
+      scope: 'ESP32 & Arduino C/C++ firmware, CAN Bus (SN65HVD230, SavvyCAN DBC), OCPP 1.6J, SSD1306 OLED, MAX98357A I2S DAC audio, and non-blocking state loops.',
       accent: 'text-emerald-600 bg-emerald-50 border-emerald-200',
     },
     {
