@@ -3,6 +3,7 @@ import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
 import { Journey } from './components/sections/Journey';
 import { ProductDevelopment } from './components/sections/ProductDevelopment';
+import { EvChargingProject } from './components/sections/EvChargingProject';
 import { KotlProject } from './components/sections/KotlProject';
 import { WebDevelopment } from './components/sections/WebDevelopment';
 import { Experience } from './components/sections/Experience';
@@ -28,25 +29,28 @@ export default function App() {
         {/* 3. Engineering Journey (3 Stages) */}
         <Journey />
 
-        {/* 4. Product Development & Electronics */}
+        {/* 4. Product Development & Electronics (Symbian Vending) */}
         <ProductDevelopment />
 
-        {/* 5. Active Personal Project: KOTL Desktop AI Robot */}
+        {/* 5. EV DC Fast Chargers & CAN-OCPP Gateway */}
+        <EvChargingProject />
+
+        {/* 6. Active Personal Project: KOTL Desktop AI Robot */}
         <KotlProject />
 
-        {/* 6. Web Development & Client Projects (Filterable 20 verified websites) */}
+        {/* 7. Web Development & Client Projects (Filterable websites) */}
         <WebDevelopment />
 
-        {/* 7. Work Experience (Altius Infoway & Symbian Vending) */}
+        {/* 8. Work Experience (Griden Power, Altius Infoway & Symbian Vending) */}
         <Experience />
 
-        {/* 8. Technical Skills (3 confirmed categories) */}
+        {/* 9. Technical Skills (3 confirmed categories) */}
         <Skills />
 
-        {/* 9. Resume & Technical Documentation */}
+        {/* 10. Resume & Technical Documentation */}
         <Resume />
 
-        {/* 10. Contact / Direct Inquiry */}
+        {/* 11. Contact / Direct Inquiry */}
         <Contact />
       </main>
 

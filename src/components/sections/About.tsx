@@ -9,23 +9,23 @@ export function About() {
     },
     {
       num: '02',
-      title: 'Product Development',
-      desc: 'Rapid PCB prototyping, connector configuration, and wiring harness assembly.',
+      title: 'Product Development & R&D',
+      desc: 'Rapid PCB prototyping, connector configuration, wiring harness assembly, and machine validation.',
     },
     {
       num: '03',
-      title: 'R&D & Machine Testing',
-      desc: 'Hands-on QA/QC validation, operational diagnostics, and system troubleshooting.',
+      title: 'Full-Stack Web Development',
+      desc: 'PHP/Laravel platforms, MySQL schemas, REST APIs, and ERP/e-commerce applications.',
     },
     {
       num: '04',
-      title: 'Full-Stack Web Development',
-      desc: 'PHP/Laravel platforms, MySQL schemas, REST APIs, and e-commerce applications.',
+      title: 'EV DC Fast Charger QC & Assembly',
+      desc: '40kW–240kW CCS2 assembly, CDM module addressing, EV simulator testing, and IMD/SPD checks.',
     },
     {
       num: '05',
-      title: 'Embedded Firmware',
-      desc: 'ESP32 C/C++ architecture, peripheral bus control, I2S audio, and OLED UI.',
+      title: 'Embedded Firmware & CAN Bus',
+      desc: 'ESP32 C/C++ architecture, CAN Bus (SN65HVD230, SavvyCAN), OCPP 1.6J, I2S audio, and OLED UI.',
     },
   ];
 
@@ -60,7 +60,7 @@ export function About() {
                 ✓
               </div>
               <div className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                <span className="font-semibold text-slate-900">Dual Discipline Core:</span> Bridging physical machine electronics, production line assembly, and commercial-grade full-stack web software under one unified engineering mindset.
+                <span className="font-semibold text-slate-900">Multi-Discipline Engineering Core:</span> Bridging 40kW–240kW EV DC fast charger QC &amp; power electronics, electromechanical R&amp;D, embedded CAN/ESP32 firmware, and commercial full-stack web software under one unified engineering mindset.
               </div>
             </div>
           </div>

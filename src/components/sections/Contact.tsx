@@ -69,13 +69,13 @@ export function Contact() {
         {/* Section Header */}
         <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="text-xs font-mono font-semibold uppercase tracking-wider text-blue-600 mb-2">
-            // 08 DIRECT ENGAGEMENT
+            // 09 DIRECT ENGAGEMENT
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
             Get in Touch
           </h2>
           <p className="text-sm sm:text-lg text-slate-600 leading-relaxed">
-            Open to technical collaborations, embedded hardware R&amp;D, and senior full-stack web engineering roles.
+            Open to technical collaborations, EV DC fast charger QC &amp; testing, embedded hardware R&amp;D, and full-stack web engineering roles.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export function Contact() {
                 Let&rsquo;s Build Something
               </h3>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed mt-2">
-                Whether you have an industrial product to prototype, a custom circuit requirement, or an enterprise Laravel platform to architect, feel free to reach out.
+                Whether you have EV charging/power electronics QC &amp; CAN diagnostics, an industrial product to prototype, or an enterprise Laravel platform to architect, feel free to reach out.
               </p>
             </div>
 
@@ -219,7 +219,7 @@ export function Contact() {
                     type="text"
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
-                    placeholder="e.g. Embedded Hardware Prototype / Laravel Platform"
+                    placeholder="e.g. EV Charger QC / Embedded Prototype / Laravel Platform"
                     className="w-full px-4 py-2.5 text-sm rounded-xl border border-slate-300 text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-colors"
                   />
                 </div>

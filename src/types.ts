@@ -27,6 +27,18 @@ export interface ProductDevProject {
   disclaimer?: string;
 }
 
+export interface EvChargingDetails {
+  title: string;
+  subtitle: string;
+  company: string;
+  status: string;
+  description: string;
+  qcScope: string[];
+  gatewayHardware: string[];
+  gatewayStack: string[];
+  capabilities: string[];
+}
+
 export interface KotlPipelineStep {
   step: string;
   tech: string;

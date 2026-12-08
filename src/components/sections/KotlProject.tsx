@@ -8,7 +8,7 @@ export function KotlProject() {
         {/* Section Header (Distinct, non-repetitive) */}
         <div className="max-w-3xl mb-10 sm:mb-12">
           <div className="text-xs font-mono font-semibold uppercase tracking-wider text-blue-600 mb-2">
-            // 04 ACTIVE EMBEDDED PROJECT
+            // 05 ACTIVE PERSONAL EMBEDDED PROJECT
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-2">
             {kotlProjectData.title}

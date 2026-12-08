@@ -1,6 +1,7 @@
 import {
   JourneyStage,
   ProductDevProject,
+  EvChargingDetails,
   KotlProjectDetails,
   FeaturedWebProject,
   WebProjectItem,
@@ -10,8 +11,8 @@ import {
 
 export const personalInfo = {
   name: 'Pratik Mandani',
-  mainTitle: 'Quality Control & Assembly Engineer (EV DC Fast Chargers)',
-  subtitle: 'EV DC Fast Chargers • Quality Control & Assembly • Electronics R&D • Embedded CAN/ESP32 • Full-Stack Web',
+  mainTitle: 'EV DC Charger QC & Full-Stack Engineer',
+  subtitle: 'EV DC Fast Chargers (40–240kW CCS2) • Quality Control & Assembly • Electronics R&D • Embedded CAN/ESP32 • Full-Stack Web',
   totalExperience: '8 Years of Experience',
   companySummary: [
     { company: 'Griden Power', period: 'Nov 2026 – Present', duration: 'Current' },
@@ -22,7 +23,7 @@ export const personalInfo = {
     'Hybrid Electronics & Communication Engineer with 8 years of hands-on experience spanning 40kW–240kW CCS2 EV DC Fast Charger Quality Control at Griden Power, electromechanical product R&D at Symbian Vending Solutions, and PHP/Laravel full-stack development at Altius Infoway, alongside active ESP32 & CAN Bus firmware projects.',
   stats: [
     { value: '8 Years', label: 'Experience' },
-    { value: '40–240kW', label: 'EV DC Chargers' },
+    { value: '240kW', label: 'CCS2 EV Chargers' },
     { value: '100+', label: 'Websites' },
     { value: '3.5 Yrs', label: 'Product / R&D' },
   ],
@@ -195,6 +196,44 @@ export const productDevProjects: ProductDevProject[] = [
     imagePath: '/images/vending/qr-system.svg',
   },
 ];
+
+export const evChargingProjectData: EvChargingDetails = {
+  title: 'EV DC Fast Chargers & CAN-OCPP Gateway',
+  subtitle: '40kW–240kW CCS2 Quality Control, Power Module Diagnostics & Embedded Telemetry',
+  company: 'Griden Power + Active EV / Embedded R&D',
+  status: 'Active Role & R&D',
+  description:
+    'Hands-on assembly, wiring verification, and end-of-line Quality Control (QC) of 40kW–240kW CCS2 DC Fast EV Charging Stations at Griden Power, paired with an active ESP32 CAN-to-OCPP diagnostic gateway for 40kW power module telemetry and SavvyCAN DBC decoding.',
+  qcScope: [
+    '40kW–240kW CCS2 Station Assembly & Wiring',
+    'CDM Controller & 30kW/40kW Module Addressing',
+    'Station Capacity Upgrades (60kW → 80kW)',
+    'EV Simulator Functional Validation',
+    'Insulation Monitoring (IMD) & SPD Testing',
+    'AC/DC Contactor & HV Fault Troubleshooting',
+  ],
+  gatewayHardware: [
+    'ESP32 Dual-Core MCU',
+    'SN65HVD230 CAN Bus Transceiver',
+    '40kW DC Power Module CAN Interface',
+    'CCS2 EV Simulator Test Bench',
+  ],
+  gatewayStack: [
+    'C/C++ Embedded Firmware',
+    'SavvyCAN & DBC Frame Decoding',
+    'CAN Bus Telemetry & Fault Parsing',
+    'OCPP 1.6J Protocol Integration',
+  ],
+  capabilities: [
+    '40kW–240kW CCS2 QC',
+    'CDM Module Addressing',
+    'EV Simulator Validation',
+    'CAN Bus Diagnostics',
+    'SavvyCAN DBC Decoding',
+    'OCPP 1.6J Gateway',
+    'IMD / SPD Safety Checks',
+  ],
+};
 
 export const kotlProjectData: KotlProjectDetails = {
   title: 'KOTL — The Smart Emotional Assistant Robot',

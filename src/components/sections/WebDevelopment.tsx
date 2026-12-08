@@ -26,7 +26,7 @@ export function WebDevelopment() {
         {/* Section Header */}
         <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="text-xs font-mono font-semibold uppercase tracking-wider text-blue-600 mb-2">
-            // 05 COMMERCIAL WEB ARCHITECTURE
+            // 06 COMMERCIAL WEB ARCHITECTURE
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
             Web Development &amp; Client Projects

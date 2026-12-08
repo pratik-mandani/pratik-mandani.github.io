@@ -12,7 +12,7 @@ export function Hero() {
             {/* System Status / Coordinate Badge */}
             <div className="inline-flex flex-wrap items-center gap-2 sm:gap-2.5 px-3 py-1 rounded-full text-[11px] sm:text-xs font-mono font-medium text-slate-600 bg-slate-100 border border-slate-200 max-w-full">
               <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse shrink-0"></span>
-              <span>SYS // EV QC, PRODUCT DEV &amp; FULL-STACK</span>
+              <span>SYS // EV QC (GRIDEN POWER), PRODUCT DEV &amp; FULL-STACK</span>
               <span className="text-slate-300 hidden sm:inline">•</span>
               <span className="text-slate-500">8 YEARS EXP</span>
             </div>
@@ -24,7 +24,7 @@ export function Hero() {
               </h1>
 
               {/* Main Professional Title */}
-              <div className="text-lg sm:text-2xl lg:text-3xl font-bold text-blue-600 mt-1.5 sm:mt-2 tracking-tight">
+              <div className="text-lg sm:text-2xl lg:text-[26px] font-bold text-blue-600 mt-1.5 sm:mt-2 tracking-tight">
                 {personalInfo.mainTitle}
               </div>
 
@@ -46,7 +46,7 @@ export function Hero() {
                   key={idx}
                   className="p-3 sm:px-3.5 sm:py-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white hover:border-slate-300 transition-colors"
                 >
-                  <div className="text-lg sm:text-xl xl:text-2xl font-extrabold text-slate-900 tracking-tight">
+                  <div className="text-lg sm:text-xl xl:text-2xl font-extrabold text-slate-900 tracking-tight whitespace-nowrap">
                     {stat.value}
                   </div>
                   <div className="text-[11px] sm:text-xs font-medium text-slate-500 mt-0.5 leading-snug">

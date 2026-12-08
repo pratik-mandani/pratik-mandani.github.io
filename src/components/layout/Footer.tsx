@@ -14,7 +14,7 @@ export function Footer() {
               {personalInfo.mainTitle}
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              Hardware R&amp;D • Embedded Firmware • Full-Stack Web Architecture
+              EV DC Charger QC • Hardware R&amp;D • Embedded CAN • Full-Stack Web Architecture
             </p>
           </div>
 

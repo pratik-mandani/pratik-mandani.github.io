@@ -8,7 +8,7 @@ export function Experience() {
         {/* Section Header */}
         <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="text-xs font-mono font-semibold uppercase tracking-wider text-blue-600 mb-2">
-            // 06 CAREER HISTORY
+            // 07 CAREER HISTORY
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-2">
             Professional Experience
