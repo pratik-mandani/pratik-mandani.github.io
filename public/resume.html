@@ -408,39 +408,136 @@
       break-before: page;
     }
 
+    /* Shared Exact A4 Full-Page Layout for both Print & Direct PDF Export */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    body.pdf-exporting {
+      background-color: #ffffff !important;
+      width: 210mm;
+      margin: 0 !important;
+      padding: 0 !important;
+      font-size: 10.9px;
+      line-height: 1.48;
+    }
+
+    body.pdf-exporting .no-print,
+    body.pdf-exporting .toolbar,
+    body.pdf-exporting .top-bar,
+    body.pdf-exporting .sheet-badge {
+      display: none !important;
+    }
+
+    body.pdf-exporting .resume-container {
+      margin: 0 !important;
+      padding: 0 !important;
+      width: 210mm !important;
+      max-width: 210mm !important;
+    }
+
+    body.pdf-exporting .resume-sheet {
+      width: 210mm;
+      min-height: 297mm;
+      height: 297mm;
+      box-sizing: border-box;
+      padding: 10mm 13mm;
+      margin: 0 !important;
+      border: none !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    body.pdf-exporting .resume-sheet > .header,
+    body.pdf-exporting .resume-sheet > .section {
+      margin-bottom: 0 !important;
+    }
+
+    body.pdf-exporting .page-break-before {
+      page-break-before: auto !important;
+      break-before: auto !important;
+    }
+
+    /* Tighter internal typography scale during PDF export (matches print) */
+    body.pdf-exporting .header { padding-bottom: 8px; }
+    body.pdf-exporting .section-title { font-size: 11px; padding-bottom: 2.5px; margin-bottom: 6px; }
+    body.pdf-exporting .summary-text { font-size: 10.3px; line-height: 1.44; }
+    body.pdf-exporting .skills-grid { gap: 6px 18px; }
+    body.pdf-exporting .skill-group { font-size: 10.1px; line-height: 1.4; }
+    body.pdf-exporting .bullet-grid { gap: 3px 16px; line-height: 1.35; font-size: 9.9px; }
+    body.pdf-exporting .bullet-grid li { font-size: 9.9px; line-height: 1.35; }
+    body.pdf-exporting .job-head { margin-bottom: 2px; }
+    body.pdf-exporting .job-company { font-size: 11.6px; }
+    body.pdf-exporting .job-progression { margin-bottom: 2px; font-size: 10px; }
+    body.pdf-exporting .job-meta-note { margin-bottom: 2.5px; font-size: 9.8px; }
+    body.pdf-exporting .job-block { margin-bottom: 9px; }
+
+    body.pdf-exporting .page-2 .section-title { margin-bottom: 8px; }
+    body.pdf-exporting .page-2 .project-entry { margin-bottom: 11px; }
+    body.pdf-exporting .page-2 .project-head { margin-bottom: 2.5px; }
+    body.pdf-exporting .page-2 .project-title { font-size: 11.6px; }
+    body.pdf-exporting .page-2 .project-type { font-size: 10.4px; }
+    body.pdf-exporting .page-2 .project-desc { font-size: 10.5px; line-height: 1.46; margin-bottom: 3px; }
+    body.pdf-exporting .page-2 .project-specs { font-size: 10.1px; line-height: 1.44; }
+    body.pdf-exporting .page-2 .web-projects-grid { gap: 10px 20px; margin-top: 5px; }
+    body.pdf-exporting .page-2 .web-proj-item { font-size: 10.4px; line-height: 1.44; }
+    body.pdf-exporting .page-2 .edu-entry { margin-top: 3px; }
+    body.pdf-exporting .page-2 .edu-deg { font-size: 11.8px; }
+    body.pdf-exporting .page-2 .edu-inst { font-size: 10.6px; margin-top: 2px; }
+
     @media print {
-      body {
+      html, body {
         background-color: #ffffff;
+        width: 210mm;
+        margin: 0;
+        padding: 0;
         font-size: 10.9px;
         line-height: 1.48;
       }
 
-      .no-print {
+      .no-print,
+      .toolbar,
+      .top-bar,
+      .sheet-badge {
         display: none !important;
       }
 
       .resume-container {
         margin: 0;
         padding: 0;
-        max-width: 100%;
+        width: 210mm;
+        max-width: 210mm;
       }
 
       .resume-sheet {
+        width: 210mm;
+        min-height: 297mm;
+        height: 297mm;
+        box-sizing: border-box;
+        padding: 10mm 13mm;
         margin: 0;
-        padding: 0;
         border: none;
         box-shadow: none;
         border-radius: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
       }
 
-      @page {
-        size: A4 portrait;
-        margin: 8.5mm 12mm 8.5mm 12mm;
+      .resume-sheet > .header,
+      .resume-sheet > .section {
+        margin-bottom: 0;
       }
 
       /* Page 1 Print Spacing */
       .header {
-        margin-bottom: 11px;
         padding-bottom: 8px;
       }
 
@@ -448,10 +545,6 @@
         font-size: 11px;
         padding-bottom: 2.5px;
         margin-bottom: 6px;
-      }
-
-      .page-1 .section {
-        margin-bottom: 11px;
       }
 
       .summary-text {
@@ -502,16 +595,12 @@
       }
 
       /* Page 2 Print Spacing */
-      .page-2 .section {
-        margin-bottom: 18px;
-      }
-
       .page-2 .section-title {
         margin-bottom: 8px;
       }
 
       .page-2 .project-entry {
-        margin-bottom: 12px;
+        margin-bottom: 11px;
       }
 
       .page-2 .project-head {
@@ -563,7 +652,7 @@
       .page-break-before {
         page-break-before: always;
         break-before: page;
-        padding-top: 0;
+        padding-top: 10mm;
       }
     }
   </style>
@@ -577,9 +666,9 @@
       <a href="/" class="btn btn-secondary">
         Back to Portfolio
       </a>
-      <a href="/resume/Pratik_Mandani.pdf" download="Pratik_Mandani.pdf" class="btn btn-secondary">
+      <button type="button" id="downloadPdfBtn" onclick="downloadDirectPDF()" class="btn btn-secondary">
         Download PDF File
-      </a>
+      </button>
       <button onclick="window.print()" class="btn btn-primary">
         Print / Save to PDF
       </button>
@@ -641,7 +730,7 @@
           <div class="skill-group">
             <div class="skill-group-title">Embedded &amp; Firmware</div>
             <div class="skill-items">
-              C, C++, ESP32, Arduino, SN65HVD230 CAN Transceiver, SavvyCAN DBC Decoding, OCPP 1.6J, GPIO, ADC, I2C, SPI, UART, I2S, Sensor Interfaces
+              C, C++, ESP32, Arduino, CAN Bus Diagnostics, GPIO, ADC, I2C, SPI, UART, I2S, Sensor Interfaces
             </div>
           </div>
           <div class="skill-group">
@@ -719,9 +808,9 @@
     <div class="resume-sheet page-2 page-break-before">
       <div class="sheet-badge no-print">Page 2 of 2</div>
 
-      <!-- 5. EV Charging & Embedded Projects -->
+      <!-- 5. EV Charging QC & Personal Embedded Project -->
       <section class="section">
-        <h2 class="section-title">EV Charging &amp; Embedded Projects</h2>
+        <h2 class="section-title">EV Charging QC &amp; Personal Embedded Project</h2>
         <div class="project-entry">
           <div class="project-head">
             <span class="project-title">40kW–240kW CCS2 DC Fast Charger Commissioning &amp; QC</span>
@@ -732,19 +821,6 @@
           </p>
           <div class="project-specs">
             <strong>Scope &amp; Diagnostics:</strong> CCS2 controller (CDM) setup, 30kW/40kW module addressing (60kW → 80kW capacity upgrades), EV simulator validation, CAN Bus diagnostics, IMD, SPD, and AC/DC contactor troubleshooting.
-          </div>
-        </div>
-
-        <div class="project-entry">
-          <div class="project-head">
-            <span class="project-title">Smart EVSE CAN-OCPP Gateway &amp; 40kW Power Module Diagnostics</span>
-            <span class="project-type">Active EV / Embedded Project</span>
-          </div>
-          <p class="project-desc">
-            Custom CAN-to-OCPP diagnostic gateway and 40kW power module communication tool for EV DC fast charger testing and validation.
-          </p>
-          <div class="project-specs">
-            <strong>Stack &amp; Tools:</strong> ESP32, SN65HVD230 CAN Bus Transceiver, SavvyCAN DBC Decoding, OCPP 1.6J.
           </div>
         </div>
 
@@ -858,5 +934,73 @@
 
   </main>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    async function downloadDirectPDF() {
+      const btn = document.getElementById('downloadPdfBtn');
+      const originalText = btn ? btn.textContent : 'Download PDF File';
+      const toolbar = document.querySelector('.toolbar, .top-bar');
+      const badges = document.querySelectorAll('.sheet-badge, .no-print');
+      const container = document.querySelector('.resume-container');
+
+      try {
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = 'Generating PDF...';
+        }
+
+        // Wait for web fonts so text metrics and line wraps match screen layout
+        if (document.fonts && document.fonts.ready) {
+          await document.fonts.ready;
+        }
+
+        // Hide toolbar & page badges and apply exact A4 export layout
+        document.body.classList.add('pdf-exporting');
+        if (toolbar) toolbar.style.display = 'none';
+        badges.forEach(function (el) { el.style.display = 'none'; });
+
+        // Force layout reflow before capture
+        void container.offsetHeight;
+
+        const opt = {
+          margin: 0,
+          filename: 'Pratik_Mandani_Resume.pdf',
+          image: { type: 'jpeg', quality: 0.98 },
+          enableLinks: true,
+          html2canvas: {
+            scale: 2,
+            useCORS: true,
+            letterRendering: true,
+            scrollY: 0,
+            scrollX: 0
+          },
+          jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+          pagebreak: { mode: [] }
+        };
+
+        const worker = html2pdf().set(opt).from(container).toPdf();
+        const pdf = await worker.get('pdf');
+
+        // Guard against subpixel 1px spillover creating a blank 3rd page
+        while (pdf.internal.getNumberOfPages() > 2) {
+          pdf.deletePage(pdf.internal.getNumberOfPages());
+        }
+
+        await worker.save();
+      } catch (err) {
+        console.error('Direct PDF generation failed:', err);
+        alert('Could not generate PDF automatically. Opening browser print dialog instead.');
+        window.print();
+      } finally {
+        document.body.classList.remove('pdf-exporting');
+        if (toolbar) toolbar.style.display = '';
+        badges.forEach(function (el) { el.style.display = ''; });
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = originalText;
+        }
+      }
+    }
+  </script>
 </body>
 </html>

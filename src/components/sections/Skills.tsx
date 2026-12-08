@@ -11,7 +11,7 @@ export function Skills() {
     {
       symbol: '⎔',
       badge: 'MCU, CAN & EMBEDDED',
-      scope: 'ESP32 & Arduino C/C++ firmware, CAN Bus (SN65HVD230, SavvyCAN DBC), OCPP 1.6J, SSD1306 OLED, MAX98357A I2S DAC audio, and non-blocking state loops.',
+      scope: 'ESP32 & Arduino C/C++ firmware, CAN Bus protocols, SSD1306 OLED, MAX98357A I2S DAC audio, GPIO/ADC/I2C/SPI/UART, and non-blocking state loops.',
       accent: 'text-emerald-600 bg-emerald-50 border-emerald-200',
     },
     {

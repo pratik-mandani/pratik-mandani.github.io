@@ -32,7 +32,7 @@ export default function App() {
         {/* 4. Product Development & Electronics (Symbian Vending) */}
         <ProductDevelopment />
 
-        {/* 5. EV DC Fast Chargers & CAN-OCPP Gateway */}
+        {/* 5. EV DC Fast Charger QC & Commissioning */}
         <EvChargingProject />
 
         {/* 6. Active Personal Project: KOTL Desktop AI Robot */}

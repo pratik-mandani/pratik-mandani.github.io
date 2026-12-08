@@ -24,8 +24,8 @@ export function About() {
     },
     {
       num: '05',
-      title: 'Embedded Firmware & CAN Bus',
-      desc: 'ESP32 C/C++ architecture, CAN Bus (SN65HVD230, SavvyCAN), OCPP 1.6J, I2S audio, and OLED UI.',
+      title: 'Embedded Firmware & Robotics',
+      desc: 'ESP32 & Arduino C/C++ firmware, CAN Bus diagnostics, I2S audio, OLED UI, and sensor interfacing (KOTL).',
     },
   ];
 

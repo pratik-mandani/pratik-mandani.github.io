@@ -42,7 +42,7 @@ export const aboutContent = {
   paragraphs: [
     'I am a Hybrid Electronics & Communication Engineer with 8 years of hands-on experience spanning EV DC Fast Charger Quality Control, electromechanical product R&D/production, and PHP/Laravel full-stack development.',
     'Currently working as a Quality Control & Assembly Engineer at Griden Power, I handle 40kW–240kW CCS2 DC fast charger assembly, power module configuration (CDM), EV simulator validation, CAN Bus diagnostics, and high-voltage safety testing (IMD/SPD/Contactors).',
-    'Previously, I led production and hardware R&D (15-member team) for 3+ years at Symbian Vending Solutions and delivered 100+ corporate, e-commerce, and ERP web applications over 4+ years at Altius Infoway, alongside active ESP32 embedded projects such as KOTL and an EVSE CAN-OCPP Gateway.',
+    'Previously, I led production and hardware R&D (15-member team) for 3+ years at Symbian Vending Solutions and delivered 100+ corporate, e-commerce, and ERP web applications over 4+ years at Altius Infoway, alongside my active ESP32 embedded project, KOTL.',
   ],
   disciplineFlow: [
     'Electronics',
@@ -198,12 +198,12 @@ export const productDevProjects: ProductDevProject[] = [
 ];
 
 export const evChargingProjectData: EvChargingDetails = {
-  title: 'EV DC Fast Chargers & CAN-OCPP Gateway',
-  subtitle: '40kW–240kW CCS2 Quality Control, Power Module Diagnostics & Embedded Telemetry',
-  company: 'Griden Power + Active EV / Embedded R&D',
-  status: 'Active Role & R&D',
+  title: 'EV DC Fast Charger QC & Commissioning',
+  subtitle: '40kW–240kW CCS2 Quality Control, Power Module Addressing & High-Voltage Safety Testing',
+  company: 'Griden Power — Production & Testing',
+  status: 'Active Role',
   description:
-    'Hands-on assembly, wiring verification, and end-of-line Quality Control (QC) of 40kW–240kW CCS2 DC Fast EV Charging Stations at Griden Power, paired with an active ESP32 CAN-to-OCPP diagnostic gateway for 40kW power module telemetry and SavvyCAN DBC decoding.',
+    'Hands-on assembly, electrical wiring verification, and end-of-line Quality Control (QC) testing of 40kW–240kW CCS2 DC Fast EV Charging Stations at Griden Power, covering CDM controller configuration, EV simulator validation, CAN Bus diagnostics, and high-voltage safety checks.',
   qcScope: [
     '40kW–240kW CCS2 Station Assembly & Wiring',
     'CDM Controller & 30kW/40kW Module Addressing',
@@ -213,25 +213,25 @@ export const evChargingProjectData: EvChargingDetails = {
     'AC/DC Contactor & HV Fault Troubleshooting',
   ],
   gatewayHardware: [
-    'ESP32 Dual-Core MCU',
-    'SN65HVD230 CAN Bus Transceiver',
-    '40kW DC Power Module CAN Interface',
+    '40kW–240kW CCS2 Charging Units',
+    '30kW / 40kW Power Modules (CDM)',
     'CCS2 EV Simulator Test Bench',
+    'AC / DC Contactors & Harnessing',
   ],
   gatewayStack: [
-    'C/C++ Embedded Firmware',
-    'SavvyCAN & DBC Frame Decoding',
-    'CAN Bus Telemetry & Fault Parsing',
-    'OCPP 1.6J Protocol Integration',
+    'End-of-Line Quality Control (QC)',
+    'CAN Bus Diagnostics & Fault Isolation',
+    'Insulation Monitoring Device (IMD)',
+    'Surge Protection Device (SPD) Checks',
   ],
   capabilities: [
     '40kW–240kW CCS2 QC',
     'CDM Module Addressing',
     'EV Simulator Validation',
     'CAN Bus Diagnostics',
-    'SavvyCAN DBC Decoding',
-    'OCPP 1.6J Gateway',
+    'Wiring Verification',
     'IMD / SPD Safety Checks',
+    'AC/DC Contactor Testing',
   ],
 };
 
@@ -624,9 +624,7 @@ export const skillsCategories: SkillCategoryGroup[] = [
       'C++',
       'ESP32',
       'Arduino',
-      'SN65HVD230 CAN Transceiver',
-      'SavvyCAN / DBC Decoding',
-      'OCPP 1.6J',
+      'CAN Bus Protocols',
       'GPIO',
       'ADC',
       'I2C',

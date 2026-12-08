@@ -13,7 +13,7 @@ export function EvChargingProject() {
             {evChargingProjectData.title}
           </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            {evChargingProjectData.subtitle} • End-of-line CCS2 charger validation at Griden Power and active ESP32 CAN-OCPP telemetry development.
+            {evChargingProjectData.subtitle} • End-of-line CCS2 DC fast charger assembly, wiring verification, and safety validation at Griden Power.
           </p>
         </div>
 
@@ -25,7 +25,7 @@ export function EvChargingProject() {
               {/* System Architecture Blueprint */}
               <div className="p-4 sm:p-5 rounded-xl sm:rounded-2xl border border-slate-800 bg-slate-900 text-slate-100 font-mono text-[11px] shadow-sm">
                 <div className="text-slate-400 text-[10px] uppercase font-bold mb-3 flex items-center justify-between">
-                  <span>// EVSE QC &amp; CAN-OCPP ARCHITECTURE</span>
+                  <span>// CCS2 DC FAST CHARGER QC PIPELINE</span>
                   <span className="inline-flex items-center gap-1.5 text-emerald-400 font-semibold">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                     <span>ACTIVE</span>
@@ -42,21 +42,21 @@ export function EvChargingProject() {
 
                   <div className="pl-3 border-l-2 border-blue-500/70 space-y-1.5 text-[11px] text-slate-300">
                     <div>
-                      ├─ EV Simulator &amp; EOL QC Bench{' '}
+                      ├─ Wiring Verification &amp; CDM Addressing{' '}
                       <span className="text-blue-400">(60kW → 80kW Upgrades)</span>
                     </div>
                     <div>
-                      └─ CAN Bus (H/L) ──{' '}
-                      <span className="font-semibold text-white">SN65HVD230 Transceiver</span>
+                      └─ Functional Validation ──{' '}
+                      <span className="font-semibold text-white">CCS2 EV Simulator Bench</span>
                     </div>
                   </div>
 
                   <div className="pl-6 border-l-2 border-emerald-500/70 space-y-1 text-[11px] text-emerald-300">
                     <div>
-                      ├─ <span className="font-semibold text-white">ESP32 MCU</span> (C/C++ Telemetry)
+                      ├─ <span className="font-semibold text-white">CAN Bus Diagnostics</span> &amp; Fault Isolation
                     </div>
-                    <div>├─ SavvyCAN DBC Frame Decoding (40kW Module Diagnostics)</div>
-                    <div>└─ OCPP 1.6J Charge Point Protocol Gateway</div>
+                    <div>├─ High-Voltage IMD &amp; SPD Safety Checks</div>
+                    <div>└─ AC/DC Contactor Switching &amp; EOL QC Sign-Off</div>
                   </div>
                 </div>
               </div>
@@ -88,22 +88,22 @@ export function EvChargingProject() {
                   SYSTEM OVERVIEW
                 </span>
                 <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-                  Smart EVSE CAN-OCPP Gateway &amp; DC Charger QC
+                  40kW–240kW CCS2 DC Fast Charger QC &amp; Commissioning
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
                   {evChargingProjectData.description}
                 </p>
               </div>
 
-              {/* Hardware & Protocol Cards */}
+              {/* Hardware & Diagnostics Cards */}
               <div className="space-y-3">
                 <div className="p-3.5 rounded-xl border border-slate-200 bg-white">
                   <div className="flex items-center justify-between mb-2">
                     <span className="font-mono font-bold uppercase tracking-wider text-slate-500 text-[11px] flex items-center gap-1.5">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-                      Gateway Hardware &amp; Test Bench
+                      Charger Hardware &amp; Test Bench
                     </span>
-                    <span className="text-[10px] font-mono text-slate-400">ESP32 + CAN</span>
+                    <span className="text-[10px] font-mono text-slate-400">CCS2 + CDM</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-800 font-medium">
                     {evChargingProjectData.gatewayHardware.map((hw, idx) => (
@@ -119,9 +119,9 @@ export function EvChargingProject() {
                   <div className="flex items-center justify-between mb-2">
                     <span className="font-mono font-bold uppercase tracking-wider text-slate-500 text-[11px] flex items-center gap-1.5">
                       <span className="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
-                      Diagnostics &amp; Protocol Stack
+                      Safety Testing &amp; Diagnostics
                     </span>
-                    <span className="text-[10px] font-mono text-indigo-600 font-semibold">SAVVYCAN / OCPP 1.6J</span>
+                    <span className="text-[10px] font-mono text-indigo-600 font-semibold">CAN BUS / IMD / SPD</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-800 font-medium">
                     {evChargingProjectData.gatewayStack.map((st, idx) => (
