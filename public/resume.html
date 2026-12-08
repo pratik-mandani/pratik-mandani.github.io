@@ -417,7 +417,6 @@
 
     body.pdf-exporting {
       background-color: #ffffff !important;
-      width: 210mm;
       margin: 0 !important;
       padding: 0 !important;
       font-size: 10.9px;
@@ -978,8 +977,7 @@
             useCORS: true,
             letterRendering: true,
             scrollY: 0,
-            scrollX: 0,
-            windowWidth: container.scrollWidth
+            scrollX: 0
           },
           jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
           pagebreak: { mode: [] }
