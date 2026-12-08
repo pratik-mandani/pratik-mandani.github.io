@@ -66,6 +66,7 @@
       gap: 6px;
       padding: 6px 14px;
       border-radius: 6px;
+      font-family: inherit;
       font-size: 12px;
       font-weight: 600;
       text-decoration: none;
@@ -942,6 +943,8 @@
       const toolbar = document.querySelector('.toolbar, .top-bar');
       const badges = document.querySelectorAll('.sheet-badge, .no-print');
       const container = document.querySelector('.resume-container');
+      const prevScrollX = window.scrollX || 0;
+      const prevScrollY = window.scrollY || 0;
 
       try {
         if (btn) {
@@ -953,6 +956,9 @@
         if (document.fonts && document.fonts.ready) {
           await document.fonts.ready;
         }
+
+        // Reset scroll before html2canvas capture to prevent viewport offset clipping
+        window.scrollTo(0, 0);
 
         // Hide toolbar & page badges and apply exact A4 export layout
         document.body.classList.add('pdf-exporting');
@@ -972,7 +978,8 @@
             useCORS: true,
             letterRendering: true,
             scrollY: 0,
-            scrollX: 0
+            scrollX: 0,
+            windowWidth: container.scrollWidth
           },
           jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
           pagebreak: { mode: [] }
@@ -999,6 +1006,7 @@
           btn.disabled = false;
           btn.textContent = originalText;
         }
+        window.scrollTo(prevScrollX, prevScrollY);
       }
     }
   </script>
