@@ -81,7 +81,7 @@ export function ProductDevelopment() {
     return (
       <div className="space-y-3">
         {/* Main View Area */}
-        <div className={`img-frame aspect-16/10 relative flex items-center justify-center p-2 sm:p-4 border border-slate-200 overflow-hidden transition-colors ${frameBg}`}>
+        <div className={`img-frame aspect-[16/10] relative flex items-center justify-center p-2 sm:p-4 border border-slate-200 overflow-hidden transition-colors ${frameBg}`}>
           {activeSlot.type === 'image' || activeSlot.type === 'schematic' ? (
             <div className="w-full h-full flex flex-col items-center justify-center relative">
               <img

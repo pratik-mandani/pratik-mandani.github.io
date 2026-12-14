@@ -24,7 +24,7 @@ export function KotlProject() {
             
             {/* Left Column: Prominent Photo + Live Architecture Pipeline (6 cols on lg) */}
             <div className="lg:col-span-6 space-y-4">
-              <div className="img-frame relative aspect-16/10 sm:aspect-16/9 bg-slate-900 overflow-hidden shadow-sm rounded-xl sm:rounded-2xl border border-slate-200">
+              <div className="img-frame relative aspect-[16/10] sm:aspect-video bg-slate-900 overflow-hidden shadow-sm rounded-xl sm:rounded-2xl border border-slate-200">
                 <img
                   src={kotlProjectData.imagePath || '/images/projects/kotl/kotl-dev-setup.webp'}
                   alt="KOTL Robot Development Setup"
