@@ -20,7 +20,7 @@ export function EvChargingProject() {
     {
       step: '02',
       title: 'Tera Term Power Module Addressing & CDM Setup',
-      detail: '30kW/40kW power module ID assignment via Tera Term; 60kW → 80kW upgrades',
+      detail: '30kW/40kW power module ID assignment via Tera Term; 60kW to 80kW upgrades',
     },
     {
       step: '03',

@@ -42,7 +42,7 @@ export const aboutContent = {
   heading: 'About Me',
   paragraphs: [
     'I am an Electronics & Communication Engineer with 8 years of multidisciplinary experience spanning EV DC Fast Charger Quality Control & Commissioning, power electronics testing, electromechanical R&D, and REST API / cloud-ready software development.',
-    'Currently at Griden Power, I execute end-of-line QC, wiring harness verification, Tera Term 30kW/40kW power module addressing, CDM controller configuration (60kW → 80kW dual-gun upgrades), EV simulator validation (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), pre-compliance EMI/EMC testing support (EQDC / ARAI), and high-voltage safety checks (IMD, SPD, AC/DC contactors).',
+    'Currently at Griden Power, I execute end-of-line QC, wiring harness verification, Tera Term 30kW/40kW power module addressing, CDM controller configuration (60kW to 80kW dual-gun upgrades), EV simulator validation (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), pre-compliance EMI/EMC testing support (EQDC / ARAI), and high-voltage safety checks (IMD, SPD, AC/DC contactors).',
     'Previously, I led a 15-member production & hardware R&D team at Symbian Vending Solutions—assembling, testing, and dispatching 200+ automated machines within a 10-day sprint using Altium Designer, Proteus 8, Fusion 360, and OpenSCAD—and built REST APIs, real-time dashboards, and cloud/IoT-ready platforms at Altius Infoway alongside active ESP32 & CAN Bus firmware work.',
   ],
   disciplineFlow: [
@@ -204,7 +204,7 @@ export const evChargingProjectData: EvChargingDetails = {
   company: 'Griden Power — Production & Testing',
   status: 'Active Role',
   description:
-    'End-of-line quality control, electrical harness verification, and commissioning of 40kW–240kW CCS2 DC Fast EV Charging Stations at Griden Power—encompassing 30kW/40kW power module addressing via Tera Term, 60kW → 80kW dual-gun upgrades, EV simulator validation (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), and pre-compliance EMI/EMC testing (EQDC / ARAI).',
+    'End-of-line quality control, electrical harness verification, and commissioning of 40kW–240kW CCS2 DC Fast EV Charging Stations at Griden Power—encompassing 30kW/40kW power module addressing via Tera Term, 60kW to 80kW dual-gun upgrades, EV simulator validation (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), and pre-compliance EMI/EMC testing (EQDC / ARAI).',
   standardsAndProtocols: [
     'IEC 61851-1',
     'DIN 70121',
@@ -216,7 +216,7 @@ export const evChargingProjectData: EvChargingDetails = {
   qcScope: [
     '40kW–240kW CCS2 Assembly & Harness QC',
     'Tera Term Power Module Addressing (30kW/40kW)',
-    '60kW → 80kW Dual-Gun CDM Upgrades',
+    '60kW to 80kW Dual-Gun CDM Upgrades',
     'EV Simulator Functional Validation',
     'Pre-Compliance EMI/EMC Support (EQDC / ARAI)',
     'IMD, SPD & AC/DC Contactor HV Safety',
@@ -531,7 +531,7 @@ export const experienceData: ExperienceItem[] = [
     responsibilities: [
       'End-of-line QC & wiring harness verification on 40kW–240kW CCS2 DC fast chargers',
       'Power module addressing (30kW/40kW modules) via Tera Term',
-      'CCS2 controller (CDM) configuration for 60kW → 80kW dual-gun upgrades',
+      'CCS2 controller (CDM) configuration for 60kW to 80kW dual-gun upgrades',
       'Pre-compliance EMI/EMC testing support (EQDC / ARAI)',
       'Functional validation using EV simulators (IEC 61851-1, DIN 70121, ISO 15118)',
       'OCPP 1.6J charger communication & CAN Bus diagnostics',
