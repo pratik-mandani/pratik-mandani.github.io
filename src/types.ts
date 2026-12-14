@@ -33,6 +33,7 @@ export interface EvChargingDetails {
   company: string;
   status: string;
   description: string;
+  standardsAndProtocols: string[];
   qcScope: string[];
   gatewayHardware: string[];
   gatewayStack: string[];

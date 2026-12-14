@@ -4,20 +4,20 @@ export function Skills() {
   const groupMeta = [
     {
       symbol: '⚡',
-      badge: 'EV QC, HARDWARE & R&D',
-      scope: '40kW–240kW CCS2 EV fast charger QC, CDM power module addressing, EV simulator & CAN Bus diagnostics, IMD/SPD safety testing, PCB design & SMD soldering.',
+      badge: 'EV STANDARDS & QC',
+      scope: 'IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J, pre-compliance EMI/EMC testing (EQDC / ARAI), Tera Term module addressing, and 40kW–240kW CCS2 safety testing.',
       accent: 'text-amber-600 bg-amber-50 border-amber-200',
     },
     {
       symbol: '⎔',
-      badge: 'MCU, CAN & EMBEDDED',
-      scope: 'ESP32 & Arduino C/C++ firmware, CAN Bus protocols, SSD1306 OLED, MAX98357A I2S DAC audio, GPIO/ADC/I2C/SPI/UART, and non-blocking state loops.',
+      badge: 'CAD, HARDWARE & MCU',
+      scope: 'Altium Designer, Proteus 8, Fusion 360, OpenSCAD, SMD/through-hole rework, ESP32/Arduino C/C++ firmware, CAN Bus protocols, I2S audio, and OLED UI.',
       accent: 'text-emerald-600 bg-emerald-50 border-emerald-200',
     },
     {
       symbol: '</>',
-      badge: 'FULL-STACK SOFTWARE',
-      scope: 'PHP/Laravel architecture, relational MySQL schemas, REST APIs, Bootstrap, Tailwind CSS, jQuery, Git version control, and client production deployments.',
+      badge: 'APIS & CLOUD READINESS',
+      scope: 'REST APIs, real-time operational dashboards, role-based admin panels, PHP/Laravel architecture, MySQL schemas, Git workflows, and cloud/IoT integration readiness.',
       accent: 'text-blue-600 bg-blue-50 border-blue-200',
     },
   ];

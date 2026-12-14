@@ -10,21 +10,21 @@ export function About() {
     {
       num: '02',
       title: 'Product Development & R&D',
-      desc: 'Rapid PCB prototyping, connector configuration, wiring harness assembly, and machine validation.',
+      desc: 'PCB design (Altium Designer, Proteus 8), 3D CAD (Fusion 360 / OpenSCAD), and 200+ systems shipped.',
     },
     {
       num: '03',
-      title: 'Full-Stack Web Development',
-      desc: 'PHP/Laravel platforms, MySQL schemas, REST APIs, and ERP/e-commerce applications.',
+      title: 'APIs, Dashboards & Cloud Readiness',
+      desc: 'REST APIs, real-time operational dashboards, admin panels, and cloud/IoT-ready backend platforms.',
     },
     {
       num: '04',
-      title: 'EV DC Fast Charger QC & Assembly',
-      desc: '40kW–240kW CCS2 assembly, CDM module addressing, EV simulator testing, and IMD/SPD checks.',
+      title: 'EV DC Fast Charger QC & EMI/EMC',
+      desc: '40kW–240kW CCS2 assembly, Tera Term module addressing, EV simulator (IEC 61851-1 / DIN 70121 / ISO 15118), OCPP 1.6J & EMI/EMC (EQDC / ARAI).',
     },
     {
       num: '05',
-      title: 'Embedded Firmware & Robotics',
+      title: 'Embedded Firmware & CAN Bus',
       desc: 'ESP32 & Arduino C/C++ firmware, CAN Bus diagnostics, I2S audio, OLED UI, and sensor interfacing (KOTL).',
     },
   ];
@@ -60,7 +60,7 @@ export function About() {
                 ✓
               </div>
               <div className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                <span className="font-semibold text-slate-900">Multi-Discipline Engineering Core:</span> Bridging 40kW–240kW EV DC fast charger QC &amp; power electronics, electromechanical R&amp;D, embedded CAN/ESP32 firmware, and commercial full-stack web software under one unified engineering mindset.
+                <span className="font-semibold text-slate-900">Multi-Discipline Engineering Core:</span> Bridging 40kW–240kW EV DC fast charger QC &amp; EMI/EMC compliance (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), electromechanical R&amp;D (Altium Designer, Proteus 8, Fusion 360), embedded CAN/ESP32 firmware, and REST API / IoT-ready backend software.
               </div>
             </div>
           </div>

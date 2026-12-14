@@ -75,7 +75,7 @@ export function Contact() {
             Get in Touch
           </h2>
           <p className="text-sm sm:text-lg text-slate-600 leading-relaxed">
-            Open to technical collaborations, EV DC fast charger QC &amp; testing, embedded hardware R&amp;D, and full-stack web engineering roles.
+            Open to EV Charging, Power Electronics Testing, Commissioning &amp; Quality Control roles in Germany and Europe • Eligible for German Skilled Worker Visa (ZAB / Section 18a).
           </p>
         </div>
 

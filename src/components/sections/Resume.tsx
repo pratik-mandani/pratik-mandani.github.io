@@ -23,7 +23,7 @@ export function Resume() {
             </h2>
 
             <p className="text-sm sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto font-normal">
-              View my complete professional background, product development history, and full-stack engineering track record.
+              Download my German/EU Lebenslauf-ready CV covering 40kW–240kW CCS2 EV fast charger QC &amp; commissioning (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), power electronics R&amp;D, and REST API engineering.
             </p>
 
             {/* Action Buttons */}

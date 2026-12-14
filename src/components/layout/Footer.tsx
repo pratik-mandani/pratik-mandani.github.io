@@ -14,7 +14,10 @@ export function Footer() {
               {personalInfo.mainTitle}
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              EV DC Charger QC • Hardware R&amp;D • Embedded CAN • Full-Stack Web Architecture
+              EV DC Charger QC (IEC 61851-1 / ISO 15118 / OCPP 1.6J) • Power Electronics • REST APIs
+            </p>
+            <p className="text-[11px] font-medium text-emerald-700 mt-1">
+              {personalInfo.relocationNotice}
             </p>
           </div>
 

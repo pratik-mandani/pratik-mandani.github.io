@@ -26,19 +26,19 @@ export default function App() {
         {/* 2. About / Engineering Philosophy */}
         <About />
 
-        {/* 3. Engineering Journey (3 Stages) */}
+        {/* 3. Engineering Journey (4 Stages) */}
         <Journey />
 
-        {/* 4. Product Development & Electronics (Symbian Vending) */}
-        <ProductDevelopment />
-
-        {/* 5. EV DC Fast Charger QC & Commissioning */}
+        {/* 4. EV DC Fast Charger QC & Commissioning (Priority Showcase) */}
         <EvChargingProject />
+
+        {/* 5. Product Development & Electronics (Symbian Vending) */}
+        <ProductDevelopment />
 
         {/* 6. Active Personal Project: KOTL Desktop AI Robot */}
         <KotlProject />
 
-        {/* 7. Web Development & Client Projects (Filterable websites) */}
+        {/* 7. Commercial Web Development & Client Projects (Compact) */}
         <WebDevelopment />
 
         {/* 8. Work Experience (Griden Power, Altius Infoway & Symbian Vending) */}

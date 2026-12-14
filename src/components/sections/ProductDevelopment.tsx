@@ -140,26 +140,26 @@ export function ProductDevelopment() {
   }
 
   return (
-    <section id="product-dev" className="py-14 sm:py-20 border-b border-slate-200 bg-white">
+    <section id="product-dev" className="py-14 sm:py-20 border-b border-slate-200 bg-[#F8FAFC]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         
         {/* Section Header */}
         <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="text-xs font-mono font-semibold uppercase tracking-wider text-blue-600 mb-2">
-            // 03 HARDWARE &amp; EMBEDDED R&amp;D
+            // 04 PRODUCT DEVELOPMENT &amp; ELECTRONICS
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
             Product Development &amp; Electronics
           </h2>
           <p className="text-sm sm:text-lg text-slate-600 leading-relaxed">
-            Hands-on engineering in vending-machine manufacturing, custom PCB prototyping, power conversion, signal isolation, and commercial machine integration at Symbian Vending Solutions.
+            Led a 15-member production team at Symbian Vending Solutions to assemble, test, and dispatch 200+ automated machines within a 10-day sprint—supported by custom PCB prototyping (Altium Designer, Proteus 8), 3D CAD (Fusion 360 / OpenSCAD), and power/signal isolation design.
           </p>
         </div>
 
         <div className="space-y-10 sm:space-y-16">
           
           {/* PROJECT 1: Reusable Vending Control Card (Image 55% LEFT, Content 45% RIGHT) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200 bg-slate-50/50 shadow-xs hover:border-slate-300 transition-all">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200 bg-white shadow-xs hover:border-slate-300 transition-all">
             
             {/* Gallery Area (55% = 7 cols on lg) */}
             <div className="lg:col-span-7">
@@ -224,7 +224,7 @@ export function ProductDevelopment() {
           </div>
 
           {/* PROJECT 2: 24V–12V Coin Mechanism Interface (REVERSE: Content 45% LEFT, Image 55% RIGHT) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200 bg-slate-50/50 shadow-xs hover:border-slate-300 transition-all">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200 bg-white shadow-xs hover:border-slate-300 transition-all">
             
             {/* Content (45% = 5 cols on lg, ordered first on desktop) */}
             <div className="lg:col-span-5 space-y-4 order-2 lg:order-1">
@@ -297,7 +297,7 @@ export function ProductDevelopment() {
           </div>
 
           {/* PROJECT 3: Touch / QR / Automatic Cup Vending (Full-Width Featured Layout) */}
-          <div className="p-4 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl border border-slate-200 bg-slate-50/50 shadow-xs hover:border-slate-300 transition-all space-y-6 sm:space-y-8">
+          <div className="p-4 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl border border-slate-200 bg-white shadow-xs hover:border-slate-300 transition-all space-y-6 sm:space-y-8">
 
             {/* Top: Real Machine Gallery (Side-by-Side on Desktop, Stacked on Mobile) */}
             <div>
