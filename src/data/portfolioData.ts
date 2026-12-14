@@ -43,7 +43,7 @@ export const aboutContent = {
   paragraphs: [
     'I am an Electronics & Communication Engineer with 8 years of multidisciplinary experience spanning EV DC Fast Charger Quality Control & Commissioning, power electronics testing, electromechanical R&D, and REST API / cloud-ready software development.',
     'Currently at Griden Power, I execute end-of-line QC, wiring harness verification, Tera Term 30kW/40kW power module addressing, CDM controller configuration (60kW to 80kW dual-gun upgrades), EV simulator validation (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), pre-compliance EMI/EMC testing support (EQDC / ARAI), and high-voltage safety checks (IMD, SPD, AC/DC contactors).',
-    'Previously, I led a 15-member production & hardware R&D team at Symbian Vending Solutions—assembling, testing, and dispatching 200+ automated machines within a 10-day sprint using Altium Designer, Proteus 8, Fusion 360, and OpenSCAD—and built REST APIs, real-time dashboards, and cloud/IoT-ready platforms at Altius Infoway alongside active ESP32 & CAN Bus firmware work.',
+    'Previously, I led a 15-member production & hardware R&D team at Symbian Vending Solutions—assembling, testing, and dispatching 200+ automated machines within a 10-day sprint with Proteus 8 (Schematic & PCB Layout) and component-level hardware integration—and built REST APIs, real-time dashboards, and cloud/IoT-ready platforms at Altius Infoway alongside active ESP32 & CAN Bus firmware work.',
   ],
   disciplineFlow: [
     'Electronics',
@@ -576,11 +576,10 @@ export const experienceData: ExperienceItem[] = [
     contextNote: 'Led a 15-member production team to assemble, test, and dispatch 200+ automated vending machines within a 10-day production sprint.',
     responsibilities: [
       'Led 15-member team to assemble, test & dispatch 200+ machines in a 10-day sprint',
-      'PCB prototyping & layout using Altium Designer and Proteus 8',
-      'Mechanical enclosures & brackets in Fusion 360 / OpenSCAD',
+      'PCB prototyping & layout using Proteus 8 (Schematic & PCB Layout)',
       'SMD & through-hole soldering, PCB repair & component-level troubleshooting',
       'Machine wiring harness, operational validation & QA/QC testing',
-      'Cross-functional integration with embedded, PLC, Raspberry Pi & software teams',
+      'Cross-functional hardware integration with embedded, PLC, Raspberry Pi & software teams',
       'Procurement, production planning, dispatch & customer technical support',
     ],
   },
@@ -607,14 +606,12 @@ export const skillsCategories: SkillCategoryGroup[] = [
     ],
   },
   {
-    category: 'CAD, HARDWARE R&D & EMBEDDED',
+    category: 'HARDWARE R&D & EMBEDDED',
     skills: [
-      'Altium Designer',
-      'Proteus 8',
-      'Fusion 360',
-      'OpenSCAD',
+      'Proteus 8 (Schematic & PCB Layout)',
       'PCB Prototyping & Repair',
       'Component-Level Troubleshooting',
+      'Hardware Integration',
       'SMD & Through-Hole Soldering',
       'C / C++',
       'ESP32',

@@ -10,7 +10,7 @@ export function About() {
     {
       num: '02',
       title: 'Product Development & R&D',
-      desc: 'PCB design (Altium Designer, Proteus 8), 3D CAD (Fusion 360 / OpenSCAD), and 200+ systems shipped.',
+      desc: 'Proteus 8 (Schematic & PCB Layout), hardware integration, component-level troubleshooting, and 200+ systems shipped.',
     },
     {
       num: '03',
@@ -60,7 +60,7 @@ export function About() {
                 ✓
               </div>
               <div className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                <span className="font-semibold text-slate-900">Multi-Discipline Engineering Core:</span> Bridging 40kW–240kW EV DC fast charger QC &amp; EMI/EMC compliance (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), electromechanical R&amp;D (Altium Designer, Proteus 8, Fusion 360), embedded CAN/ESP32 firmware, and REST API / IoT-ready backend software.
+                <span className="font-semibold text-slate-900">Multi-Discipline Engineering Core:</span> Bridging 40kW–240kW EV DC fast charger QC &amp; EMI/EMC compliance (IEC 61851-1, DIN 70121, ISO 15118, OCPP 1.6J), electromechanical R&amp;D (Proteus 8 Schematic &amp; PCB Layout), embedded CAN/ESP32 firmware, and REST API / IoT-ready backend software.
               </div>
             </div>
           </div>

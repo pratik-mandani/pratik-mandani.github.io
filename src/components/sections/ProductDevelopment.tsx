@@ -152,7 +152,7 @@ export function ProductDevelopment() {
             Product Development &amp; Electronics
           </h2>
           <p className="text-sm sm:text-lg text-slate-600 leading-relaxed">
-            Led a 15-member production team at Symbian Vending Solutions to assemble, test, and dispatch 200+ automated machines within a 10-day sprint—supported by custom PCB prototyping (Altium Designer, Proteus 8), 3D CAD (Fusion 360 / OpenSCAD), and power/signal isolation design.
+            Led a 15-member production team at Symbian Vending Solutions to assemble, test, and dispatch 200+ automated machines within a 10-day sprint—supported by custom PCB prototyping in Proteus 8 (Schematic &amp; PCB Layout), hardware integration, and power/signal isolation design.
           </p>
         </div>
 

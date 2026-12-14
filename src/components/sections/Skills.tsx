@@ -10,8 +10,8 @@ export function Skills() {
     },
     {
       symbol: '⎔',
-      badge: 'CAD, HARDWARE & MCU',
-      scope: 'Altium Designer, Proteus 8, Fusion 360, OpenSCAD, SMD/through-hole rework, ESP32/Arduino C/C++ firmware, CAN Bus protocols, I2S audio, and OLED UI.',
+      badge: 'HARDWARE R&D & EMBEDDED',
+      scope: 'Proteus 8 (Schematic & PCB Layout), PCB prototyping & repair, component-level troubleshooting, SMD/through-hole soldering, ESP32/Arduino C/C++ firmware, and CAN Bus protocols.',
       accent: 'text-emerald-600 bg-emerald-50 border-emerald-200',
     },
     {
